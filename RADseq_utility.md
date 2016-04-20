@@ -23,13 +23,17 @@ dependencies such as mysql, php, and apache2.
 
 **Command-specific arguments:**  
 
-    workflow [databasename] [reference]		                     -- databasename should NOT include "_radtags" suffix
-                                                                 -- reference is absolute path to bowtie2-indexed    
-                                                                    reference or specify "denovo" for denovo analysis
-    demult-derep [mapping_file] [index_read] [read1] [read2]     -- Mapping file MUST be in the following format (VERY IMPORTANT!):
-                                                                    #WellPosition  SampleID   IndexSequence	    Rep  PopulationID
-                                                                     A1	           Sample1.1  TTCATCCGTAACGGGA  1	 Pop1
-                                                                     B1	           Sample2.1  TTCATCCGGTACCTCA  1	 Pop1
-                                                                  -- read2 is optional
+    workflow [databasename] [reference]	     -- databasename should NOT include "_radtags" suffix
+                                             -- reference is absolute path to bowtie2-indexed    
+                                                reference or specify "denovo" for denovo analysis
+    demult-derep [mapping_file] [index_read] [read1] [read2]     
+
+
+**Mapping file MUST be in the following format:**    
+
+WellPosition | SampleID | IndexSequence | Rep | PopulationID    
+:--: | :--: | :--: | :--: | :--:  
+A1           | Sample1.1 | TTCATCCGTAACGGGA | 1	| Pop1    
+B1           | Sample2.1 | TTCATCCGGTACCTCA | 1	| Pop1    
 
 Additional metadata categories can be added subsequent to the PopulationID field.
