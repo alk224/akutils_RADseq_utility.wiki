@@ -11,9 +11,11 @@ dependencies such as mysql, php, and apache2.
 
 **Commands:**  
 
-    workflow        -- workflow command will first look for demult-derep output. If not present, will attempt to generate    
-                       it, and will look for index.fastq, read1.fastq, and read2.fastq. If files are named otherwise, 
-                       script will fail. Also requires a sample map file (any file that starts with "map").
+    workflow        -- workflow command will first look for demult-derep output. 
+                       If not present, will attempt to generate it, and will look 
+                       for index.fastq, read1.fastq, and read2.fastq. If files are 
+                       named otherwise, script will fail. Also requires a sample map 
+                       file (any file that starts with "map").
     default-derep
     db-load
     db-unload
