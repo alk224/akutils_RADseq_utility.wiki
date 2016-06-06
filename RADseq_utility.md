@@ -3,7 +3,7 @@
 **Process RADseq data through a Stacks pipeline.**  
 
 This script assumes you already have Stacks functioning with all of its
-dependencies such as mysql, php, and apache2.
+dependencies.  
 
 **Usage (order is important):**  
 
