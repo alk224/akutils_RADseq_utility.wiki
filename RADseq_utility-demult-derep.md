@@ -1,6 +1,6 @@
 ### RADseq_utility demult-derep
 
-**Run the demultiplexing and dereplicating script only**  
+Run the demultiplexing and dereplicating component only  
 
 **Usage (order is important)** 
 
