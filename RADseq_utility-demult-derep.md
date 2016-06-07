@@ -6,7 +6,7 @@ Run the demultiplexing and dereplicating component only
 
     Radseq_utility.sh demult-derep [mapping_file] [index_read] [read1] [read2]  
 
-*read2 is optional*
+***[read2]*** *is optional*
 
 
 **Order of commands**  
