@@ -1,6 +1,6 @@
 ### RADseq_utility workflow ###
 
-**Process RADseq data through a Stacks-based workflow.**  
+Process RADseq data through a Stacks-based workflow.  
 
 **Usage (order is important):**  
 
