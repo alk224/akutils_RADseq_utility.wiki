@@ -1,1 +1,13 @@
-##RADseq_utility combine-data
+###RADseq_utility combine-data  
+
+Combine demult-derep outputs into a single directory for a larger analysis  
+
+**Usage (order is important):**  
+
+    RADseq_utility combine-data [analysis_directory] [target_directory]
+
+        [analysis_directory] is where the data you want to combine currently resides  
+        [target_directory] is where you want the data to be combined  
+
+This script can only combine one analysis at a time into the target. You need  
+only to have performed the demult-derep command on any data you wish to include.  
