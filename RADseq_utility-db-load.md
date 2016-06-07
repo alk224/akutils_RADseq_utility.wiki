@@ -6,4 +6,4 @@ Load your database into MySql for viewing via the web interface
 
     RADseq_utility db-load [analysis_directory]  
 
-[analysis_directory] is either RADseq_workflow_denovo or RADseq_denovo_reference  
+*[analysis_directory] is either RADseq_workflow_denovo or RADseq_denovo_reference*  
