@@ -16,18 +16,21 @@ dependencies.
                        for index.fastq, read1.fastq, and read2.fastq. If files are 
                        named otherwise, script will fail. Also requires a sample map 
                        file (any file that starts with "map").
-    default-derep
+    demult-derep
+    combine-data
     db-load
     db-unload
     help
 
 **Command-specific arguments:**  
 
-    workflow [databasename] [reference]	     -- databasename should NOT include "_radtags" suffix
-                                             -- reference is absolute path to bowtie2-indexed    
-                                                reference or specify "denovo" for denovo analysis
+    workflow [databasename] [reference]	     -- databasename should NOT include "_radtags" suffix  
+                                             -- reference is absolute path to bowtie2-indexed  
+                                                reference or specify "denovo" for denovo analysis  
+
     demult-derep [mapping_file] [index_read] [read1] [read2]     
 
+    combine-data [analysis_directory] [target_directory]
 
 **Mapping file MUST be in the following format:**    
 
