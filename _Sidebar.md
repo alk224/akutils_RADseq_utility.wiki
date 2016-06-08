@@ -7,7 +7,9 @@
 [RADseq_utility workflow](https://github.com/alk224/akutils_RADseq_utility/wiki/RADseq_utility-workflow)  
 
 **Tutorials**  
-[Process multiple runs](https://github.com/alk224/akutils_RADseq_utility/wiki/Process-multiple-runs)  
+[Process a single run denovo](https://github.com/alk224/akutils_RADseq_utility/wiki/Process-multiple-runs)  
+[Process multiple runs denovo](https://github.com/alk224/akutils_RADseq_utility/wiki/Process-multiple-runs)  
+[Process a single run](https://github.com/alk224/akutils_RADseq_utility/wiki/Process-multiple-runs)  
 
 **Wiki Home**  
 [Wiki Home](https://github.com/alk224/akutils_RADseq_utility/wiki)  
