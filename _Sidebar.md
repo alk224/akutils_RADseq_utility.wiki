@@ -10,6 +10,7 @@
 [Process a single run denovo](https://github.com/alk224/akutils_RADseq_utility/wiki/Process-single-run-denovo)  
 [Process multiple runs denovo](https://github.com/alk224/akutils_RADseq_utility/wiki/Process-multiple-runs-denovo)  
 [Process a single run with reference](https://github.com/alk224/akutils_RADseq_utility/wiki/Process-single-run-reference)  
+[Export MySql data locally](https://github.com/alk224/akutils_RADseq_utility/wiki/Export-MySql-data-locally)  
 
 **Wiki Home**  
 [Wiki Home](https://github.com/alk224/akutils_RADseq_utility/wiki)  
